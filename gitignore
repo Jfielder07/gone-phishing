@@ -16,3 +16,10 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Training data and personal emails (too large, and private)
+ml/data/
+ml/output/
+real_test/
+*.mbox
+sample_real*.eml
