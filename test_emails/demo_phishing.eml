@@ -1,0 +1,40 @@
+From: "Northfield University IT Services" <it-helpdesk@northfield-edu-support.com>
+To: student@example.edu
+Subject: URGENT: Your mailbox has been suspended - action required
+Date: Mon, 30 Nov 2026 08:14:22 -0600
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="NF-BOUNDARY-7731"
+
+--NF-BOUNDARY-7731
+Content-Type: text/plain; charset="utf-8"
+
+Dear Student,
+
+We detected unusual activity on your university email account. Your mailbox
+has been SUSPENDED and will be permanently deleted within 24 hours.
+
+To restore access, you must verify your account immediately:
+https://portal.example.edu/mailbox/verify
+
+Failure to act now will result in the loss of all emails, files and your
+student account password.
+
+Northfield University IT Services
+Security Alert Team
+
+--NF-BOUNDARY-7731
+Content-Type: text/html; charset="utf-8"
+
+<html><body style="font-family:Arial,sans-serif">
+<p>Dear Student,</p>
+<p>We detected <b>unusual activity</b> on your university email account. Your mailbox
+has been <b>SUSPENDED</b> and will be permanently deleted <b>within 24 hours</b>.</p>
+<p>To restore access, you must verify your account immediately:</p>
+<p><a href="http://203.0.113.45/owa/login.php?user=student">https://portal.example.edu/mailbox/verify</a></p>
+<p>Click here if the link above does not work: <a href="http://bit.ly/nf-restore-mailbox">Restore my mailbox</a></p>
+<p>Failure to act now will result in the loss of all emails, files and your
+student account password!!!</p>
+<p>Northfield University IT Services<br>Security Alert Team</p>
+</body></html>
+
+--NF-BOUNDARY-7731--
