@@ -147,5 +147,5 @@ python -m ml.predict_email test_emails/demo_phishing.eml test_emails/demo_safe.e
 
 ## Use of generative AI
 
-Claude (Anthropic) assisted with code generation, tests, setup guides and documentation.
+Claude (Anthropic) assisted with code generation, tests, setup guides and formatting.
 ChatGPT (OpenAI) assisted with connecting Neon to Render. See the project report for details.
