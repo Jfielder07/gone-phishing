@@ -67,7 +67,7 @@ The app runs without any keys:
 | no `GEMINI_API_KEY` | Phishing results show the "explanation unavailable" notice |
 | no `DATABASE_URL` | Analyses work, but nothing is saved |
 
-To turn these on, copy `.env.example` to `.env` and fill in:
+To turn these on, create an .env file and fill in:
 
 ```
 GEMINI_API_KEY=your-key-from-aistudio.google.com
